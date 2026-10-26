@@ -4,14 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jemeet Shahi — Full Stack Developer</title>
-<meta name="description" content="Full stack developer shipping MERN, Next.js, Flutter and ML products. M.Sc. IT, CHARUSAT.">
+<meta name="description" content="Full stack developer shipping MERN, Next.js, Flask, Flutter and ML products. M.Sc. IT, CHARUSAT.">
+<meta property="og:title" content="Jemeet Shahi — Full Stack Developer">
+<meta property="og:description" content="MERN, Next.js, Flask and ML products, built end to end.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0e1320;--panel:#151c2e;--line:#26304a;--tx:#e8ecf6;--mu:#8d99b5;--ac:#6c9cff;--ok:#ffb454;--g:#59e0a8;
 --sans:'Space Grotesk',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root:not([data-theme="dark"]){}
 @media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f4f6fb;--panel:#fff;--line:#d5dbea;--tx:#141a2b;--mu:#586280;--ac:#2c5ce0;--ok:#b36b00;--g:#0c8a5c}}
 :root[data-theme="light"]{--bg:#f4f6fb;--panel:#fff;--line:#d5dbea;--tx:#141a2b;--mu:#586280;--ac:#2c5ce0;--ok:#b36b00;--g:#0c8a5c}
 *{box-sizing:border-box;margin:0}
@@ -33,7 +36,7 @@ h1{font-size:clamp(36px,5.4vw,60px);line-height:1.05;letter-spacing:-.03em;font-
 h1 em{font-style:normal;color:var(--ac)}
 .lede{color:var(--mu);margin:20px 0 28px;max-width:46ch}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
-.btn{padding:11px 18px;border-radius:8px;font-weight:500;text-decoration:none;border:1px solid var(--line);display:inline-block}
+.btn{padding:11px 18px;border-radius:8px;font-weight:500;text-decoration:none;border:1px solid var(--line);display:inline-block;transition:transform .15s}
 .btn.p{background:var(--ac);color:#0b1020;border-color:var(--ac)}
 .btn:hover{transform:translateY(-1px)}
 .term{background:var(--panel);border:1px solid var(--line);border-radius:12px;font:13px/1.55 var(--mono);overflow:hidden}
@@ -64,7 +67,6 @@ h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;margin-bottom:8px}
 .proj summary::-webkit-details-marker{display:none}
 .proj h3{font-size:21px}.proj .yr{font:12px var(--mono);color:var(--mu)}
 .proj .t{grid-column:1/-1;color:var(--mu);font-size:14px}
-.proj summary::after{content:"+";position:absolute}
 .proj[open] summary .yr::after{content:" · open"}
 .body{padding:0 22px 22px;display:grid;grid-template-columns:1fr 1fr;gap:22px;border-top:1px solid var(--line);padding-top:18px}
 .body h4{font:500 12px var(--mono);color:var(--ok);margin-bottom:6px}
@@ -73,6 +75,7 @@ h2{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.02em;margin-bottom:8px}
 .tag{font:12px var(--mono);border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--mu)}
 .links{display:flex;gap:16px;margin-top:12px;font:13px var(--mono)}.links a{color:var(--ac)}
 .badge{font:11px var(--mono);color:var(--ok);border:1px solid var(--ok);border-radius:5px;padding:1px 7px;margin-left:8px;vertical-align:middle}
+.badge.n{color:var(--g);border-color:var(--g)}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
 .card h3{font-size:16px;margin-bottom:10px}
@@ -97,8 +100,8 @@ footer{padding:28px 0;color:var(--mu);font:13px var(--mono);border-top:1px solid
 <div>
 <p class="status"><span class="dot"></span>Open to internships &amp; full-time · Gujarat, India</p>
 <h1>Full stack developer who ships the <em>entire request path.</em></h1>
-<p class="lede">From a Next.js page to a JWT-secured API, a Razorpay webhook and a MongoDB write. Also Flutter apps and scikit-learn models. M.Sc. IT at CHARUSAT, graduating 2027.</p>
-<div class="cta"><a class="btn p" href="#work">See case studies</a><a class="btn" href="#" id="resume">Download resume</a><a class="btn" href="#contact">Contact</a></div>
+<p class="lede">From a Next.js page to a JWT-secured API, a Razorpay webhook and a MongoDB write. Also Flask automation engines, Flutter apps and scikit-learn models. M.Sc. IT at CHARUSAT, graduating 2027.</p>
+<div class="cta"><a class="btn p" href="#work">See case studies</a><a class="btn" href="JemeetShahi_Resume.pdf" download>Download resume</a><a class="btn" href="#contact">Contact</a></div>
 </div>
 <div class="term" role="region" aria-label="Interactive terminal">
 <div class="tb"><i></i><i></i><i></i><span>jemeet@portfolio — try a command</span></div>
@@ -121,38 +124,37 @@ footer{padding:28px 0;color:var(--mu);font:13px var(--mono);border-top:1px solid
 <h2>Projects.</h2>
 <p class="sub">Click a project to open the problem, what I built and the stack.</p>
 
-<details class="proj" open><summary><h3>Nexora<span class="badge">flagship</span></h3><span class="yr">2026</span><span class="t">Multi-category e-commerce marketplace with a Gemini AI shopping assistant</span></summary>
+<details class="proj" open><summary><h3>Grievance360<span class="badge n">latest</span></h3><span class="yr">Sep–Oct 2026</span><span class="t">Grievance redressal portal for colleges with a background automation engine</span></summary>
+<div class="body"><div><h4>PROBLEM</h4><ul><li>Paper registers and inboxes let student complaints stall, with no deadlines, no escalation and no visibility for admins.</li></ul>
+<h4 style="margin-top:14px">STACK</h4><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MongoDB Atlas</span><span class="tag">PyMongo</span><span class="tag">Bootstrap 5</span><span class="tag">Chart.js</span><span class="tag">openpyxl</span><span class="tag">Vercel</span></div></div>
+<div><h4>WHAT I BUILT</h4><ul><li>Student, staff and admin roles with Flask-Login and role guards across 70+ routes; anonymous filing and validated uploads in GridFS.</li><li>Automation engine on a scheduler thread: least-loaded staff assignment, 24-hour fast-track for emergencies, Jaccard duplicate detection, 3-level SLA escalation.</li><li>Pre-breach SLA warnings, stalled-ticket reminders, auto-closure and CSAT requests.</li><li>Chart.js analytics, Excel export, knowledge base, live ticket tracking and SMTP notifications.</li></ul></div></div></details>
+
+<details class="proj"><summary><h3>Nexora<span class="badge">flagship</span></h3><span class="yr">2026</span><span class="t">Multi-category e-commerce marketplace with a Gemini AI shopping assistant</span></summary>
 <div class="body"><div><h4>PROBLEM</h4><ul><li>Shoppers waste time filtering large catalogs and comparing products by hand.</li></ul>
 <h4 style="margin-top:14px">STACK</h4><div class="tags"><span class="tag">React 19</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Express</span><span class="tag">Gemini</span><span class="tag">Razorpay</span><span class="tag">JWT</span><span class="tag">Tailwind</span><span class="tag">Vitest</span></div>
-<div class="links"><a href="#">Live demo</a><a href="https://github.com/Jemeet-2783">GitHub</a></div></div>
+<div class="links"><a href="https://github.com/Jemeet-2783/Nexora" target="_blank" rel="noopener">GitHub</a></div></div>
 <div><h4>WHAT I BUILT</h4><ul><li>Gemini assistant that helps users discover and compare products conversationally.</li><li>JWT + bcrypt auth, user profiles, admin panel for catalog and orders.</li><li>Razorpay checkout; Express hardened with Helmet, CORS and rate limiting.</li><li>Vitest suite covering critical flows.</li></ul></div></div></details>
 
 <details class="proj"><summary><h3>Tour and Travels Platform</h3><span class="yr">2025</span><span class="t">Tours, hotels and transport booking with role-based dashboards</span></summary>
 <div class="body"><div><h4>PROBLEM</h4><ul><li>Travel booking needs fast pages, safe payments and separate admin and user views.</li></ul>
 <h4 style="margin-top:14px">STACK</h4><div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Node</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">JWT</span><span class="tag">Razorpay</span></div>
-<div class="links"><a href="#">Live demo</a><a href="https://github.com/Jemeet-2783">GitHub</a></div></div>
+<div class="links"><a href="https://github.com/Jemeet-2783/travel-agency-site" target="_blank" rel="noopener">GitHub</a></div></div>
 <div><h4>WHAT I BUILT</h4><ul><li>Next.js SSR that cut page load about 35% versus client rendering.</li><li>Modular REST API with 5+ resource controllers.</li><li>Razorpay with webhook signature verification.</li><li>JWT middleware, Mongoose schemas and strict server-side validation.</li></ul></div></div></details>
 
 <details class="proj"><summary><h3>Used Car Price Predictor</h3><span class="yr">2026</span><span class="t">ML web app with live accuracy and model switching</span></summary>
 <div class="body"><div><h4>PROBLEM</h4><ul><li>Used car pricing is opaque; buyers and sellers need a data-backed estimate.</li></ul>
 <h4 style="margin-top:14px">STACK</h4><div class="tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span></div>
-<div class="links"><a href="#">Live demo</a><a href="https://github.com/Jemeet-2783">GitHub</a></div></div>
+<div class="links"><a href="https://github.com/Jemeet-2783/used-car-predictor" target="_blank" rel="noopener">GitHub</a></div></div>
 <div><h4>WHAT I BUILT</h4><ul><li>Random Forest and Linear Regression models with live R² shown.</li><li>Pipeline: null handling, outliers, encoding, Car_Age, StandardScaler.</li><li>Depreciation and mileage charts; switch between 5 brands in real time.</li></ul></div></div></details>
-
-<details class="proj"><summary><h3>Accommodation Booking System</h3><span class="yr">2025</span><span class="t">Real-time room reservations with guest and admin roles</span></summary>
-<div class="body"><div><h4>PROBLEM</h4><ul><li>Manual room booking causes double bookings and no admin visibility.</li></ul>
-<h4 style="margin-top:14px">STACK</h4><div class="tags"><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Bootstrap 5</span><span class="tag">JavaScript</span></div>
-<div class="links"><a href="#">Live demo</a><a href="https://github.com/Jemeet-2783">GitHub</a></div></div>
-<div><h4>WHAT I BUILT</h4><ul><li>Full CRUD for rooms, reservations and users.</li><li>Session auth with separate guest and admin flows, server-side validation.</li><li>Responsive UI tested across breakpoints.</li></ul></div></div></details>
 </div></section>
 
 <section id="skills"><div class="wrap">
 <h2>Stack, by layer.</h2><p class="sub">Tools I reach for first.</p>
 <div class="grid">
-<div class="card"><h3>Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Bootstrap</span></div></div>
-<div class="card"><h3>Backend</h3><div class="tags"><span class="tag">Node</span><span class="tag">Express</span><span class="tag">PHP</span><span class="tag">ASP.NET</span><span class="tag">REST</span></div></div>
-<div class="card"><h3>Data</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">Mongoose</span><span class="tag">MySQL</span><span class="tag">SQLite</span></div></div>
-<div class="card"><h3>Security</h3><div class="tags"><span class="tag">JWT</span><span class="tag">bcrypt</span><span class="tag">Helmet</span><span class="tag">Rate limiting</span><span class="tag">Validation</span></div></div>
+<div class="card"><h3>Frontend</h3><div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind</span><span class="tag">Bootstrap</span><span class="tag">Chart.js</span></div></div>
+<div class="card"><h3>Backend</h3><div class="tags"><span class="tag">Node</span><span class="tag">Express</span><span class="tag">Flask</span><span class="tag">PHP</span><span class="tag">ASP.NET</span><span class="tag">REST</span></div></div>
+<div class="card"><h3>Data</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">Mongoose</span><span class="tag">PyMongo</span><span class="tag">MySQL</span><span class="tag">SQLite</span></div></div>
+<div class="card"><h3>Security</h3><div class="tags"><span class="tag">JWT</span><span class="tag">bcrypt</span><span class="tag">Role-based access</span><span class="tag">Helmet</span><span class="tag">Rate limiting</span><span class="tag">Validation</span></div></div>
 <div class="card"><h3>Mobile</h3><div class="tags"><span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Firebase</span></div></div>
 <div class="card"><h3>ML &amp; AI</h3><div class="tags"><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Gemini API</span></div></div>
 </div>
@@ -163,13 +165,13 @@ footer{padding:28px 0;color:var(--mu);font:13px var(--mono);border-top:1px solid
 
 <section id="about"><div class="wrap two">
 <div><h2>I ship products, not fragments.</h2>
-<p class="sub" style="margin-top:14px">M.Sc. IT student building on a BCA foundation. I care about clean architecture, server-side validation and interfaces that feel fast. I build to learn one specific thing, a webhook, a data pipeline, an admin dashboard, and take it all the way to production.</p></div>
-<div class="kv"><div><span>role</span><span>Full Stack Developer</span></div><div><span>education</span><span>M.Sc. IT, CHARUSAT · 2027</span></div><div><span>core</span><span>MERN + Next.js</span></div><div><span>also</span><span>Flutter · ML</span></div><div><span>base</span><span>Gujarat, India</span></div><div><span>status</span><span style="color:var(--g)">available</span></div></div>
+<p class="sub" style="margin-top:14px">M.Sc. IT student building on a BCA foundation. I care about clean architecture, server-side validation and interfaces that feel fast. I build to learn one specific thing, a webhook, a data pipeline, a scheduler, an admin dashboard, and take it all the way to production.</p></div>
+<div class="kv"><div><span>role</span><span>Full Stack Developer</span></div><div><span>education</span><span>M.Sc. IT, CHARUSAT · 2027</span></div><div><span>core</span><span>MERN + Next.js</span></div><div><span>also</span><span>Flask · Flutter · ML</span></div><div><span>base</span><span>Gujarat, India</span></div><div><span>status</span><span style="color:var(--g)">available</span></div></div>
 </div></section>
 
 <section id="contact"><div class="wrap">
 <p class="ct">Hiring a full stack developer? Let's talk.</p>
-<div class="cta"><a class="btn p" href="mailto:YOUR_EMAIL@example.com">Email me</a><a class="btn" href="https://linkedin.com/in/jemeet-shahi09" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Jemeet-2783" target="_blank" rel="noopener">GitHub</a></div>
+<div class="cta"><a class="btn p" href="mailto:jemeetshahi721@gmail.com">Email me</a><a class="btn" href="https://linkedin.com/in/jemeet-shahi09" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Jemeet-2783" target="_blank" rel="noopener">GitHub</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 Jemeet Shahi · jemeet-shahi-portfolio.vercel.app</div></footer>
@@ -179,12 +181,12 @@ const $=s=>document.querySelector(s),out=$('#out'),cmd=$('#cmd');
 const L=(t,c='')=>{const d=document.createElement('div');d.className=c;d.innerHTML=t;out.appendChild(d);out.scrollTop=out.scrollHeight};
 const C={
 help:()=>L('commands: <span class="o">about skills projects certs contact resume clear</span>'),
-about:()=>{L('Jemeet Shahi — Full Stack Developer');L('M.Sc. IT @ CHARUSAT (2027) · MERN, Next.js, Flutter, ML','m')},
-skills:()=>{L('<span class="c">frontend</span> React Next.js TypeScript Tailwind');L('<span class="c">backend </span> Node Express PHP REST');L('<span class="c">data    </span> MongoDB MySQL');L('<span class="c">security</span> JWT bcrypt Helmet rate-limit');L('<span class="c">mobile  </span> Flutter Dart Firebase');L('<span class="c">ml      </span> scikit-learn Pandas Gemini')},
-projects:()=>{L('<span class="o">1</span> Nexora — e-commerce + Gemini AI assistant');L('<span class="o">2</span> Tour &amp; Travels — Next.js SSR, Razorpay webhooks');L('<span class="o">3</span> Used Car Price Predictor — ML app');L('<span class="o">4</span> Accommodation Booking — PHP + MySQL');L('<a class="c" href="#work">→ open case studies</a>')},
+about:()=>{L('Jemeet Shahi — Full Stack Developer');L('M.Sc. IT @ CHARUSAT (2027) · MERN, Next.js, Flask, Flutter, ML','m')},
+skills:()=>{L('<span class="c">frontend</span> React Next.js TypeScript Tailwind');L('<span class="c">backend </span> Node Express Flask PHP REST');L('<span class="c">data    </span> MongoDB MySQL');L('<span class="c">security</span> JWT bcrypt Helmet rate-limit');L('<span class="c">mobile  </span> Flutter Dart Firebase');L('<span class="c">ml      </span> scikit-learn Pandas Gemini')},
+projects:()=>{L('<span class="o">1</span> Grievance360 — Flask portal + automation engine');L('<span class="o">2</span> Nexora — e-commerce + Gemini AI assistant');L('<span class="o">3</span> Tour &amp; Travels — Next.js SSR, Razorpay webhooks');L('<span class="o">4</span> Used Car Price Predictor — ML app');L('<a class="c" href="#work">→ open case studies</a>')},
 certs:()=>L('GenAI Data Analytics Simulation — Tata iQ / Forage (2026)'),
-contact:()=>{L('<a class="c" href="https://linkedin.com/in/jemeet-shahi09">linkedin.com/in/jemeet-shahi09</a>');L('<a class="c" href="https://github.com/Jemeet-2783">github.com/Jemeet-2783</a>')},
-resume:()=>L('resume link not set yet — add RESUME_URL in the page','o'),
+contact:()=>{L('<a class="c" href="mailto:jemeetshahi721@gmail.com">jemeetshahi721@gmail.com</a>');L('<a class="c" href="https://linkedin.com/in/jemeet-shahi09">linkedin.com/in/jemeet-shahi09</a>');L('<a class="c" href="https://github.com/Jemeet-2783">github.com/Jemeet-2783</a>')},
+resume:()=>{L('<a class="c" href="JemeetShahi_Resume.pdf" download>↓ JemeetShahi_Resume.pdf</a>')},
 clear:()=>{out.innerHTML=''}
 };
 $('#chips').innerHTML=Object.keys(C).filter(k=>k!='clear').map(k=>`<button type="button">${k}</button>`).join('');
